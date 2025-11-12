@@ -15,20 +15,20 @@
 <h3>📚 O que você encontrará aqui:</h3>
 <pre><code class="language-plaintext">┌─────────────────────────────────────────────────────────────────┐
 │  📖 Documentação Técnica Completa                               │
-│  🛠️ Guias de Implementação Passo a Passo                       │
+│  🛠️ Guias de Implementação Passo a Passo                        │
 │  🔧 Troubleshooting e Resolução de Problemas                    │
 │  💡 Best Practices e Design Patterns                            │
 │  🎓 Tutoriais e Laboratórios Práticos                           │
 │  📊 Casos de Uso e Arquiteturas de Referência                   │
-│  🤖 Scripts e Automações                                         │
-│  🔐 Procedimentos de Segurança                                   │
+│  🤖 Scripts e Automações                                        │
+│  🔐 Procedimentos de Segurança                                  │
 └─────────────────────────────────────────────────────────────────┘
 </code></pre>
 <hr>
 <h2>🚀 Navegação Rápida</h2>
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width="33%" valign="top"&gt;
+<table>
+<tr>
+<td width="33%" valign="top">
 <h3>🔐 Segurança</h3>
 <ul>
 <li><a href="https://claude.ai/chat/Cisco-ISE"><strong>Cisco ISE</strong></a> - Identity Services Engine</li>
@@ -38,8 +38,8 @@
 <li><a href="https://claude.ai/chat/FortiGate"><strong>FortiGate</strong></a> - Next-Gen Firewall</li>
 <li><a href="https://claude.ai/chat/Security-Operations"><strong>Security Operations</strong></a> - SecOps</li>
 </ul>
-&lt;/td&gt;
-&lt;td width="33%" valign="top"&gt;
+</td>
+<td width="33%" valign="top">
 <h3>🌐 Infraestrutura</h3>
 <ul>
 <li><a href="https://claude.ai/chat/Catalyst-Center"><strong>Catalyst Center</strong></a> - Network Automation</li>
@@ -49,8 +49,8 @@
 <li><a href="https://claude.ai/chat/Networking-Fundamentals"><strong>Networking Fundamentals</strong></a></li>
 <li><a href="https://claude.ai/chat/Cloud-Infrastructure"><strong>Cloud Infrastructure</strong></a></li>
 </ul>
-&lt;/td&gt;
-&lt;td width="33%" valign="top"&gt;
+</td>
+<td width="33%" valign="top">
 <h3>⚙️ Automação &amp; DevOps</h3>
 <ul>
 <li><a href="https://claude.ai/chat/Ansible-Playbooks"><strong>Ansible Playbooks</strong></a></li>
@@ -60,14 +60,14 @@
 <li><a href="https://claude.ai/chat/CICD-Pipelines"><strong>CI/CD Pipelines</strong></a></li>
 <li><a href="https://claude.ai/chat/AIOps-Platform"><strong>AIOps Platform</strong></a></li>
 </ul>
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
+</td>
+</tr>
+</table>
 <hr>
 <h2>📋 Categorias Principais</h2>
 <h3>🛡️ 1. Cisco Solutions</h3>
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;🔍 Clique para expandir Soluções Cisco&lt;/b&gt;&lt;/summary&gt;
+<details>
+<summary>🔍 Clique para expandir Soluções Cisco</summary>
 <h4>🔐 Segurança e Identidade</h4>
 
 Solução | Descrição | Links Rápidos
@@ -82,40 +82,37 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 <hr>
 <h2>📞 Suporte &amp; Contato</h2>
 <h3>🆘 Precisa de Ajuda?</h3>
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width="33%"&gt;
+<table>
+<tr>
+<td width="33%">
 <h4>💬 Chat &amp; Colaboração</h4>
 <ul>
-<li><strong>Slack</strong>: #bu-engenharia</li>
 <li><strong>Teams</strong>: BU Engenharia</li>
 <li><strong>Email</strong>: engenharia@gpsit.com.br</li>
 </ul>
-&lt;/td&gt;
-&lt;td width="33%"&gt;
+</td>
+<td width="33%">
 <h4>📚 Recursos Internos</h4>
 <ul>
-<li><a href="https://portal.gpsit.com.br/">Internal Portal</a></li>
+<li><a href="#">Portal Privado</a></li>
 <li><a href="https://glpi.gpsit.com.br/">GLPI Tickets</a></li>
-<li><a href="https://confluence.gpsit.com.br/">Confluence</a></li>
 </ul>
-&lt;/td&gt;
-&lt;td width="33%"&gt;
+</td>
+<td width="33%">
 <h4>🔧 Ferramentas</h4>
 <ul>
 <li><a href="https://gitlab.gpsit.com.br/">GitLab</a></li>
 <li><a href="https://grafana.gpsit.com.br/">Grafana</a></li>
-<li><a href="https://zabbix.gpsit.com.br/">Zabbix</a></li>
 </ul>
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
+</td>
+</tr>
+</table>
 <h3>👥 Equipe de Documentação</h3>
 <p>Responsáveis pela manutenção e curadoria da Wiki:</p>
 <ul>
-<li>📖 <strong>Documentation Lead</strong>: [Nome] - [email]</li>
-<li>✍️ <strong>Technical Writers</strong>: [Nomes]</li>
-<li>🔍 <strong>Reviewers</strong>: [Nomes]</li>
+<li>📖 <strong>Documentation Lead</strong>: Amândio Vaz - amandio.vaz@gpsit.com.br</li>
+<li>✍️ <strong>Technical Writers</strong>: Amândio Vaz - amandio.vaz@gpsit.com.br</li>
+<li>🔍 <strong>Reviewers</strong>: Todos(as)</li>
 </ul>
 <hr>
 <h2>📊 Estatísticas da Wiki</h2>
@@ -123,7 +120,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 │  📈 WIKI STATS                                               │
 ├──────────────────────────────────────────────────────────────┤
 │  📄 Total de Páginas: 2+                                   │
-│  👥 Contribuidores: 15+                                      │
+│  👥 Contribuidores: 1+                                      │
 │  📅 Última Atualização: Novembro 2025                        │
 │  🔥 Páginas Mais Visitadas:                                  │
 │     1. Cisco ISE Quick Start                                 │
@@ -152,46 +149,46 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </ul>
 <hr>
 <h2>🎯 Roadmap da Wiki</h2>
-<h3>2024 Q4 - 2025 Q1</h3>
+<h3>2025 Q4 - 2026 Q1</h3>
 <pre><code class="language-mermaid">gantt
     title Wiki Development Roadmap
-    dateFormat YYYY-MM-DD
+    dateFormat DD-MM-YYYY
     section Content
-    Cisco Documentation Expansion    :2024-11-01, 60d
-    Fortinet Deep Dive              :2024-12-01, 45d
-    AIOps &amp; ML Content              :2025-01-01, 60d
+    Cisco Documentation Expansion    :11-11-2025, 60d
+    Fortinet Deep Dive              :11-12-2025, 45d
+    AIOps &amp; ML Content              :20-01-2026, 60d
     
     section Labs
-    Advanced Security Labs          :2024-11-15, 75d
-    Cloud Native Labs               :2024-12-15, 60d
-    AI/ML Integration Labs          :2025-01-15, 45d
+    Advanced Security Labs          :20-11-2025, 75d
+    Cloud Native Labs               :10-12-2026, 60d
+    AI/ML Integration Labs          :15-01-2026, 45d
     
     section Tools
-    Interactive Diagrams            :2024-11-01, 30d
-    Code Playground                 :2024-12-01, 45d
-    Search Enhancement              :2025-01-01, 30d
+    Interactive Diagrams            :01-02-2026, 30d
+    Code Playground                 :05-03-2026, 45d
+    Search Enhancement              :10-05-2026, 30d
 </code></pre>
 <hr>
-&lt;div align="center"&gt;
-<h2>🌟 Wiki criada com ❤️ pela BU Engenharia GPS IT</h2>
+<div align="center">
+<h2>🌟 Wiki iniciada com muito ❤️ por Amândio Vaz, para **TODOS** os times técnicos da GPS IT ©2025.</h2>
 <p><strong>📚 Compartilhando Conhecimento • 🚀 Acelerando Aprendizado • 💡 Inovando Sempre</strong></p>
 <hr>
 <p><img src="https://img.shields.io/badge/GPS_IT-Engineering-blue?style=for-the-badge" alt="GPS IT">
 <img src="https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg?style=for-the-badge" alt="Made with">
-<img src="https://img.shields.io/badge/Last%20Update-November%202024-success?style=for-the-badge" alt="Last Update"></p>
+<img src="https://img.shields.io/badge/Last%20Update-November%202025-success?style=for-the-badge" alt="Last Update"></p>
 <p><strong><a href="https://claude.ai/chat/Home">🏠 Home</a></strong> • <strong><a href="https://claude.ai/chat/Documentation">📖 Documentação</a></strong> • <strong><a href="https://claude.ai/chat/Training">🎓 Treinamentos</a></strong> • <strong><a href="https://claude.ai/chat/Support">💬 Suporte</a></strong></p>
 <hr>
 <p><em>"A melhor maneira de aprender é ensinando, e a melhor maneira de ensinar é documentando."</em></p>
-<p><strong>© 2024 GPS IT Services - BU Engenharia | Todos os direitos reservados</strong></p>
-&lt;/div&gt;</body></html><div align="center">
+<p><strong>© 2025 GPS IT - BU Engenharia | Todos os direitos reservados</strong></p>
+</div></body></html><div align="center">
 
 # 🌐 Portal de Conhecimento Técnico
-## BU Engenharia - GPS IT Services
+## BU Engenharia - GPS IT
 
-![Version](https://img.shields.io/badge/version-2024.Q4-blue?style=flat-square)
+![Version](https://img.shields.io/badge/version-2025.Q4-blue?style=flat-square)
 ![Status](https://img.shields.io/badge/status-active-success?style=flat-square)
 ![Contributors](https://img.shields.io/badge/contributors-15+-orange?style=flat-square)
-![Last Update](https://img.shields.io/badge/last%20update-november%202024-informational?style=flat-square)
+![Last Update](https://img.shields.io/badge/last%20update-november%202025-informational?style=flat-square)
 
 **🎯 Centro de Excelência em Infraestrutura, Segurança e Automação**
 
@@ -203,7 +200,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ## 🎉 Bem-vindo ao Portal de Conhecimento
 
-Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia da GPS IT Services**. Aqui você encontrará documentação detalhada, guias práticos, tutoriais hands-on, troubleshooting guides e melhores práticas para todas as tecnologias e soluções que implementamos e operamos.
+Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia da GPS IT**. Aqui você encontrará documentação detalhada, guias práticos, tutoriais hands-on, troubleshooting guides e melhores práticas para todas as tecnologias e soluções que implementamos e operamos.
 
 ### 📚 O que você encontrará aqui:
 
@@ -328,7 +325,6 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 | Ferramenta | Tipo | Links Úteis |
 |------------|------|-------------|
 | **[[Ansible](https://claude.ai/chat/Ansible)](Ansible)** | Configuration Management | [[Playbooks](https://claude.ai/chat/Ansible-Playbooks)](Ansible-Playbooks) • [[Roles](https://claude.ai/chat/Ansible-Roles)](Ansible-Roles) • [[Best Practices](https://claude.ai/chat/Ansible-Best-Practices)](Ansible-Best-Practices) |
-| **[[Terraform](https://claude.ai/chat/Terraform)](Terraform)** | Infrastructure as Code | [[Modules](https://claude.ai/chat/Terraform-Modules)](Terraform-Modules) • [[Providers](https://claude.ai/chat/Terraform-Providers)](Terraform-Providers) • [[State Management](https://claude.ai/chat/Terraform-State)](Terraform-State) |
 | **[[n8n](https://claude.ai/chat/n8n-Workflows)](n8n-Workflows)** | Workflow Automation | [[Workflows Library](https://claude.ai/chat/n8n-Workflows-Library)](n8n-Workflows-Library) • [[Custom Nodes](https://claude.ai/chat/n8n-Custom-Nodes)](n8n-Custom-Nodes) • [[Integration](https://claude.ai/chat/n8n-Integration)](n8n-Integration) |
 | **[[Python](https://claude.ai/chat/Python-Automation)](Python-Automation)** | Scripting & Automation | [[Scripts Library](https://claude.ai/chat/Python-Scripts)](Python-Scripts) • [[APIs](https://claude.ai/chat/Python-API-Integration)](Python-API-Integration) • [[Best Practices](https://claude.ai/chat/Python-Best-Practices)](Python-Best-Practices) |
 | **[[GitLab CI/CD](https://claude.ai/chat/GitLab-CICD)](GitLab-CICD)** | Continuous Integration | [[Pipelines](https://claude.ai/chat/GitLab-Pipelines)](GitLab-Pipelines) • [[Runners](https://claude.ai/chat/GitLab-Runners)](GitLab-Runners) • [[Security](https://claude.ai/chat/GitLab-Security)](GitLab-Security) |
@@ -467,9 +463,8 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 | [**[Lab 03: FortiGate HA Cluster](https://claude.ai/chat/Lab-03-FortiGate-HA)**](Lab-03-FortiGate-HA) | Intermediário | 2h | Active-Active HA, Session Sync |
 | [**[Lab 04: Catalyst Center SDA](https://claude.ai/chat/Lab-04-Catalyst-SDA)**](Lab-04-Catalyst-SDA) | Avançado | 4h | Fabric, Overlay, Automation |
 | [**[Lab 05: Ansible Network Automation](https://claude.ai/chat/Lab-05-Ansible)**](Lab-05-Ansible) | Intermediário | 3h | Playbooks, Roles, Templates |
-| [**[Lab 06: Terraform Multi-Cloud](https://claude.ai/chat/Lab-06-Terraform)**](Lab-06-Terraform) | Avançado | 4h | AWS, Azure, GCP |
-| [**[Lab 07: Kubernetes Security](https://claude.ai/chat/Lab-07-K8s-Security)**](Lab-07-K8s-Security) | Avançado | 3h | RBAC, Network Policies, Admission Controllers |
-| [**[Lab 08: AI-Powered NOC](https://claude.ai/chat/Lab-08-AIOps-NOC)**](Lab-08-AIOps-NOC) | Expert | 5h | ML Models, LLM Integration, Auto-remediation |
+| [**[Lab 06: Kubernetes Security](https://claude.ai/chat/Lab-07-K8s-Security)**](Lab-07-K8s-Security) | Avançado | 3h | RBAC, Network Policies, Admission Controllers |
+| [**[Lab 07: AI-Powered NOC](https://claude.ai/chat/Lab-08-AIOps-NOC)**](Lab-08-AIOps-NOC) | Expert | 5h | ML Models, LLM Integration, Auto-remediation |
 
 ---
 
@@ -501,7 +496,6 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 
 #### ⚙️ Automation Issues
 - [[Ansible Playbook Failures](https://claude.ai/chat/TS-Ansible-Failures)](TS-Ansible-Failures)
-- [[Terraform State Issues](https://claude.ai/chat/TS-Terraform-State)](TS-Terraform-State)
 - [[CI/CD Pipeline Errors](https://claude.ai/chat/TS-CICD-Errors)](TS-CICD-Errors)
 - [[API Integration Problems](https://claude.ai/chat/TS-API-Integration)](TS-API-Integration)
 
@@ -554,7 +548,6 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 | **FortiGate** | [[FortiGate Best Practices](https://claude.ai/chat/FortiGate-Best-Practices)](FortiGate-Best-Practices) | HA, Policies, Performance |
 | **Catalyst Center** | [[Catalyst Best Practices](https://claude.ai/chat/Catalyst-Best-Practices)](Catalyst-Best-Practices) | SDA, Automation, Assurance |
 | **Ansible** | [[Ansible Best Practices](https://claude.ai/chat/Ansible-Best-Practices)](Ansible-Best-Practices) | Playbooks, Roles, Variables |
-| **Terraform** | [[Terraform Best Practices](https://claude.ai/chat/Terraform-Best-Practices)](Terraform-Best-Practices) | Modules, State, Workspaces |
 | **Kubernetes** | [[K8s Best Practices](https://claude.ai/chat/Kubernetes-Best-Practices)](Kubernetes-Best-Practices) | Security, Scaling, Monitoring |
 | **Python** | [[Python Best Practices](https://claude.ai/chat/Python-Best-Practices)](Python-Best-Practices) | Coding Standards, Testing, Performance |
 
@@ -607,7 +600,6 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 |-----------|-----------|------|
 | **Python Scripts** | Automação em Python | [[Python Scripts Library](https://claude.ai/chat/Python-Scripts-Library)](Python-Scripts-Library) |
 | **Ansible Playbooks** | Playbooks reutilizáveis | [[Ansible Playbooks Library](https://claude.ai/chat/Ansible-Playbooks-Library)](Ansible-Playbooks-Library) |
-| **Terraform Modules** | Módulos IaC | [[Terraform Modules Library](https://claude.ai/chat/Terraform-Modules-Library)](Terraform-Modules-Library) |
 | **Shell Scripts** | Scripts Bash/Shell | [[Shell Scripts Library](https://claude.ai/chat/Shell-Scripts-Library)](Shell-Scripts-Library) |
 | **PowerShell** | Scripts Windows | [[PowerShell Scripts Library](https://claude.ai/chat/PowerShell-Scripts-Library)](PowerShell-Scripts-Library) |
 | **n8n Workflows** | Workflows de automação | [[n8n Workflows Library](https://claude.ai/chat/n8n-Workflows-Library)](n8n-Workflows-Library) |
@@ -630,7 +622,6 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 |------------|-----------|--------------|
 | **[[Prometheus](https://claude.ai/chat/Prometheus)](Prometheus)** | Metrics Collection | [[Setup](https://claude.ai/chat/Prometheus-Setup)](Prometheus-Setup) • [[Queries](https://claude.ai/chat/Prometheus-Queries)](Prometheus-Queries) • [[Alerts](https://claude.ai/chat/Prometheus-Alerts)](Prometheus-Alerts) |
 | **[[Grafana](https://claude.ai/chat/Grafana)](Grafana)** | Visualization | [[Dashboards](https://claude.ai/chat/Grafana-Dashboards)](Grafana-Dashboards) • [[Plugins](https://claude.ai/chat/Grafana-Plugins)](Grafana-Plugins) • [[Alerts](https://claude.ai/chat/Grafana-Alerts)](Grafana-Alerts) |
-| **[[ELK Stack](https://claude.ai/chat/ELK-Stack)](ELK-Stack)** | Log Management | [[Elasticsearch](https://claude.ai/chat/Elasticsearch)](Elasticsearch) • [[Logstash](https://claude.ai/chat/Logstash)](Logstash) • [[Kibana](https://claude.ai/chat/Kibana)](Kibana) |
 | **[[Zabbix](https://claude.ai/chat/Zabbix)](Zabbix)** | Infrastructure Monitoring | [[Setup](https://claude.ai/chat/Zabbix-Setup)](Zabbix-Setup) • [[Templates](https://claude.ai/chat/Zabbix-Templates)](Zabbix-Templates) • [[Triggers](https://claude.ai/chat/Zabbix-Triggers)](Zabbix-Triggers) |
 
 ### 📈 Observability Practices
@@ -692,7 +683,6 @@ Esta Wiki é o repositório oficial de conhecimento técnico da **BU Engenharia 
 - [[Fortinet Documentation](https://docs.fortinet.com/)](https://docs.fortinet.com/)
 - [[AWS Documentation](https://docs.aws.amazon.com/)](https://docs.aws.amazon.com/)
 - [[Kubernetes Documentation](https://kubernetes.io/docs/)](https://kubernetes.io/docs/)
-- [[Terraform Documentation](https://www.terraform.io/docs/)](https://www.terraform.io/docs/)
 - [[Ansible Documentation](https://docs.ansible.com/)](https://docs.ansible.com/)
 
 </td>
@@ -729,12 +719,12 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 ┌──────────────────────────────────────────────────────────────┐
 │  📝 PROCESSO DE CONTRIBUIÇÃO                                 │
 ├──────────────────────────────────────────────────────────────┤
-│  1. Identifique uma área que precisa de documentação        │
-│  2. Crie ou edite a página na Wiki                          │
-│  3. Siga os templates e padrões de documentação             │
-│  4. Adicione exemplos práticos e código quando aplicável    │
-│  5. Revise gramática e formatação                           │
-│  6. Notifique o time no Slack sobre a nova documentação     │
+│  1. Identifique uma área que precisa de documentação         │
+│  2. Crie ou edite a página na Wiki                           │
+│  3. Siga os templates e padrões de documentação              │
+│  4. Adicione exemplos práticos e código quando aplicável     │
+│  5. Revise gramática e formatação                            │
+│  6. Notifique o time por email sobre a nova documentação     │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -746,13 +736,13 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 - [**[Templates](https://claude.ai/chat/Documentation-Templates)**](Documentation-Templates) - Templates prontos para uso
 - [**[Review Process](https://claude.ai/chat/Documentation-Review-Process)**](Documentation-Review-Process) - Processo de revisão
 
-### 🏆 Top Contributors
+### 🏆 Top Contributors (Em breve, eu espero)
 
-| Contribuidor | Páginas Criadas | Especialidade |
-|--------------|-----------------|---------------|
-| 🥇 **[Nome]** | 45 | Cisco ISE, Security |
-| 🥈 **[Nome]** | 38 | FortiGate, SD-WAN |
-| 🥉 **[Nome]** | 32 | DevOps, Automation |
+| Contribuidor | Páginas Criadas | Especialidade   |
+|--------------|-----------------|-----------------|
+| 🥇 **[Nome]** |   10        | Cisco ISE, Security|
+| 🥈 **[Nome]** |    5        |  FortiGate, SD-WAN |
+| 🥉 **[Nome]** |    2        | DevOps, Automation |
 
 ---
 
@@ -775,7 +765,6 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 #### 📚 Recursos Internos
 - [[Internal Portal](https://portal.gpsit.com.br/)](https://portal.gpsit.com.br)
 - [[GLPI Tickets](https://glpi.gpsit.com.br/)](https://glpi.gpsit.com.br)
-- [[Confluence](https://confluence.gpsit.com.br/)](https://confluence.gpsit.com.br)
 
 </td>
 <td width="33%">
@@ -793,9 +782,9 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 
 Responsáveis pela manutenção e curadoria da Wiki:
 
-- 📖 **Documentation Lead**: [Nome] - [email]
-- ✍️ **Technical Writers**: [Nomes]
-- 🔍 **Reviewers**: [Nomes]
+- 📖 **Documentation Lead**: Amândio Vaz - amandio.vaz@gpsit.com.br
+- ✍️ **Technical Writers**: Amândio Vaz
+- 🔍 **Reviewers**: Todos
 
 ---
 
@@ -805,14 +794,14 @@ Responsáveis pela manutenção e curadoria da Wiki:
 ┌──────────────────────────────────────────────────────────────┐
 │  📈 WIKI STATS                                               │
 ├──────────────────────────────────────────────────────────────┤
-│  📄 Total de Páginas: 250+                                   │
-│  👥 Contribuidores: 15+                                      │
-│  📅 Última Atualização: Novembro 2024                        │
+│  📄 Total de Páginas: 2+                                     │
+│  👥 Contribuidores: 1                                        │
+│  📅 Última Atualização: Novembro 2025                        │
 │  🔥 Páginas Mais Visitadas:                                  │
 │     1. Cisco ISE Quick Start                                 │
-│     2. FortiGate Troubleshooting                            │
-│     3. Ansible Playbooks Library                            │
-│     4. Python Automation Scripts                            │
+│     2. FortiGate Troubleshooting                             │
+│     3. Ansible Playbooks Library                             │
+│     4. Python Automation Scripts                             │
 │     5. Kubernetes Security                                   │
 └──────────────────────────────────────────────────────────────┘
 ```
@@ -821,7 +810,7 @@ Responsáveis pela manutenção e curadoria da Wiki:
 
 ## 🔄 Atualizações Recentes
 
-### ✨ Últimas Adições (Novembro 2024)
+### ✨ Últimas Adições (Novembro 2025)
 
 - ✅ **Novo Lab**: [[Lab 08 - AI-Powered NOC](https://claude.ai/chat/Lab-08-AIOps-NOC)](Lab-08-AIOps-NOC)
 - ✅ **Atualização**: [[Catalyst Center API Guide](https://claude.ai/chat/Catalyst-Center-API)](Catalyst-Center-API) - Novas endpoints
@@ -840,7 +829,7 @@ Responsáveis pela manutenção e curadoria da Wiki:
 
 ## 🎯 Roadmap da Wiki
 
-### 2024 Q4 - 2025 Q1
+### 2025 Q4 - 2026 Q1
 
 ```mermaid
 gantt
@@ -874,7 +863,7 @@ gantt
 
 ![GPS IT](https://img.shields.io/badge/GPS_IT-Engineering-blue?style=for-the-badge)
 ![Made with](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg?style=for-the-badge)
-![Last Update](https://img.shields.io/badge/Last%20Update-November%202024-success?style=for-the-badge)
+![Last Update](https://img.shields.io/badge/Last%20Update-November%202025-success?style=for-the-badge)
 
 **[[🏠 Home](https://claude.ai/chat/Home)](Home)** • **[[📖 Documentação](https://claude.ai/chat/Documentation)](Documentation)** • **[[🎓 Treinamentos](https://claude.ai/chat/Training)](Training)** • **[[💬 Suporte](https://claude.ai/chat/Support)](Support)**
 
@@ -882,6 +871,6 @@ gantt
 
 *"A melhor maneira de aprender é ensinando, e a melhor maneira de ensinar é documentando."*
 
-**© 2024 GPS IT - BU Engenharia | Todos os direitos reservados**
+**© 2025 GPS IT - BU Engenharia | Todos os direitos reservados**
 
 </div>
