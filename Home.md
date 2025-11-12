@@ -8,12 +8,14 @@
 <img src="https://img.shields.io/badge/last%20update-november%202025-informational?style=flat-square" alt="Last Update"></p>
 <p><strong>🎯 Centro de Excelência em Infraestrutura, Segurança e Automação</strong></p>
 <p><em>Documentação técnica completa, guias práticos e melhores práticas para soluções enterprise</em></p>
+<p><em>Não se torne mais um desses profissionais medíocres que confundem ego com competência. Achar-se superior porque domina meia dúzia de ferramentas ou ostenta certificados é o caminho mais rápido para a irrelevância. O verdadeiro valor está em compartilhar o que se sabe, fortalecer quem está ao lado e fazer o conhecimento circular. Colabore, contribua e prove que inteligência sem generosidade é só vaidade travestida de mérito.</em></p>
 <hr>
 </div>
-<h2>🎉 Bem-vindo ao Portal de Conhecimento</h2>
-<p>Esta Wiki é o repositório oficial de conhecimento técnico da <strong>BU Engenharia da GPS IT </strong>. Aqui você encontrará documentação detalhada, guias práticos, tutoriais hands-on, troubleshooting guides e melhores práticas para todas as tecnologias e soluções que implementamos e operamos.</p>
+<h2>🎉 Bem-vindo ao Portal de Conhecimento da GPS IT</h2>
+<p>Esta Wiki é o repositório oficial de conhecimento técnico que se inicia da <strong>BU Engenharia da GPS IT </strong>. Aqui você encontrará documentação detalhada, guias práticos, tutoriais hands-on, troubleshooting guides e melhores práticas para todas as tecnologias e soluções que implementamos e operamos.</p>
 <h3>📚 O que você encontrará aqui:</h3>
-<pre><code class="language-plaintext">┌─────────────────────────────────────────────────────────────────┐
+<pre><code class="language-plaintext">
+┌─────────────────────────────────────────────────────────────────┐
 │  📖 Documentação Técnica Completa                               │
 │  🛠️ Guias de Implementação Passo a Passo                        │
 │  🔧 Troubleshooting e Resolução de Problemas                    │
@@ -40,7 +42,7 @@
 </ul>
 </td>
 <td width="33%" valign="top">
-<h3>🌐 Infraestrutura</h3>
+<h3>🌐 Infraestrutura Moderna</h3>
 <ul>
 <li><a href="https://claude.ai/chat/Catalyst-Center"><strong>Catalyst Center</strong></a> - Network Automation</li>
 <li><a href="https://claude.ai/chat/Cisco-SD-WAN"><strong>Cisco SD-WAN</strong></a> - WAN Modernization</li>
@@ -51,8 +53,9 @@
 </ul>
 </td>
 <td width="33%" valign="top">
-<h3>⚙️ Automação &amp; DevOps</h3>
+<h3>⚙️ Observability e Automação &amp; DevOps</h3>
 <ul>
+<li><a href="https://claude.ai/chat/Observability-Stacks"><strong>Observability Stacks</strong></a></li>
 <li><a href="https://claude.ai/chat/Ansible-Playbooks"><strong>Ansible Playbooks</strong></a></li>
 <li><a href="https://claude.ai/chat/Python-Automation"><strong>Python Automation</strong></a></li>
 <li><a href="https://claude.ai/chat/n8n-Workflows"><strong>n8n Workflows</strong></a></li>
@@ -64,10 +67,12 @@
 </table>
 <hr>
 <h2>📋 Categorias Principais</h2>
-###🛡️ 1. Cisco
+
+### 🛡️ 1. Cisco
 
 <details>
-<summary>🔍 Clique para expandir Soluções Cisco</summary>
+<summary><b>🔍 Clique para expandir Soluções Cisco</b></summary>
+
 #### 🔐 Segurança e Identidade
 
 Solução | Descrição | Links Rápidos
@@ -77,6 +82,14 @@ Cisco Duo | Multi-Factor Authentication | Setup Guide • Integration • Admin 
 Cisco Umbrella | Cloud Security Gateway | Deployment • Policies • Reporting
 Secure Endpoint | Endpoint Protection Platform | Installation • Policies • Response
 WSA | Web Security Appliance | Configuration • Policies • Integration
+
+#### 🌐 Rede
+
+| Solução | Descrição | Links Rápidos |
+|---------|-----------|---------------|
+| **[Catalyst Center](Catalyst-Center)** | Intent-Based Network Automation | [Architecture](Catalyst-Center-Architecture) • [Automation](Catalyst-Center-Automation) • [API Guide](Catalyst-Center-API) |
+| **[SD-WAN](Cisco-SD-WAN)** | Software-Defined WAN | [Design](SD-WAN-Design) • [Implementation](SD-WAN-Implementation) • [Operations](SD-WAN-Operations) |
+| **[TrustSec](Cisco-TrustSec)** | Software-Defined Segmentation | [Design Guide](TrustSec-Design) • [Implementation](TrustSec-Implementation) • [Troubleshooting](TrustSec-Troubleshooting) |
 
 </details>
 
@@ -218,13 +231,13 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ## 🎓 Guias e Tutoriais
 
-### 📖 Getting Started
+### 📖 Introdução
 
 <table>
 <tr>
 <td width="50%">
 
-#### 🚀 Quick Start Guides
+#### 🚀 Guias de Início Rápido
 - [**[New Engineer Onboarding](https://claude.ai/chat/New-Engineer-Onboarding)**](New-Engineer-Onboarding)
 - [**[Lab Environment Setup](https://claude.ai/chat/Lab-Environment-Setup)**](Lab-Environment-Setup)
 - [**[Tools Installation](https://claude.ai/chat/Tools-Installation)**](Tools-Installation)
@@ -234,7 +247,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </td>
 <td width="50%">
 
-#### 📚 Learning Paths
+#### 📚 Caminhos de Aprendizagem
 - [**[Network Engineer Path](https://claude.ai/chat/Learning-Path-Network)**](Learning-Path-Network)
 - [**[Security Engineer Path](https://claude.ai/chat/Learning-Path-Security)**](Learning-Path-Security)
 - [**[DevOps Engineer Path](https://claude.ai/chat/Learning-Path-DevOps)**](Learning-Path-DevOps)
@@ -246,7 +259,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ---
 
-### 🛠️ Hands-On Labs
+### 🛠️ Laboratórios Práticos
 
 | Lab | Nível | Duração | Tópicos |
 |-----|-------|---------|---------|
@@ -260,15 +273,15 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ---
 
-## 🔧 Troubleshooting & Problem Resolution
+## 🔧 Solução de Problemas e Resolução de Dificuldades
 
-### 🚨 Troubleshooting Guides
+### 🚨 Guias de Resolução de Problemas (Troubleshooting)
 
 <table>
 <tr>
 <td width="33%">
 
-#### 🔐 Security Issues
+#### 🔐 Problemas de Segurança
 - [[ISE Authentication Failures](https://claude.ai/chat/TS-ISE-Auth-Failures)](TS-ISE-Auth-Failures)
 - [[Duo MFA Not Working](https://claude.ai/chat/TS-Duo-MFA-Issues)](TS-Duo-MFA-Issues)
 - [[FortiGate VPN Problems](https://claude.ai/chat/TS-FortiGate-VPN)](TS-FortiGate-VPN)
@@ -277,7 +290,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </td>
 <td width="33%">
 
-#### 🌐 Network Issues
+#### 🌐 Problemas de Rede
 - [[Connectivity Problems](https://claude.ai/chat/TS-Connectivity)](TS-Connectivity)
 - [[SD-WAN Path Selection](https://claude.ai/chat/TS-SD-WAN-Path)](TS-SD-WAN-Path)
 - [[BGP Issues](https://claude.ai/chat/TS-BGP-Issues)](TS-BGP-Issues)
@@ -286,7 +299,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </td>
 <td width="33%">
 
-#### ⚙️ Automation Issues
+#### ⚙️ Problemas de Automação
 - [[Ansible Playbook Failures](https://claude.ai/chat/TS-Ansible-Failures)](TS-Ansible-Failures)
 - [[CI/CD Pipeline Errors](https://claude.ai/chat/TS-CICD-Errors)](TS-CICD-Errors)
 - [[API Integration Problems](https://claude.ai/chat/TS-API-Integration)](TS-API-Integration)
@@ -304,26 +317,26 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ---
 
-## 💡 Best Practices & Standards
+## 💡 Melhores Práticas e Padrões
 
-### 🏆 Design Principles
+### 🏆 Princípios de Design
 
 ```plaintext
 ┌──────────────────────────────────────────────────────────────┐
-│  🎯 CORE DESIGN PRINCIPLES                                   │
+│  🎯 PRINCÍPIOS FUNDAMENTAIS DE DESIGN                        |           │
 ├──────────────────────────────────────────────────────────────┤
-│  • Security by Design - Segurança em todas as camadas       │
-│  • Automation First - Automatizar tudo que for possível     │
-│  • Infrastructure as Code - Infraestrutura versionada       │
-│  • Zero Trust Model - Nunca confie, sempre verifique        │
-│  • Observability - Monitorar, medir, melhorar               │
-│  • High Availability - Eliminar pontos únicos de falha      │
-│  • Scalability - Projetar para crescimento                  │
+│  • Security by Design - Segurança em todas as camadas        │
+│  • Automation First - Automatizar tudo que for possível      │
+│  • Infrastructure as Code - Infraestrutura versionada        │
+│  • Zero Trust Model - Nunca confie, sempre verifique         │
+│  • Observability - Monitorar, medir, melhorar                │
+│  • High Availability - Eliminar pontos únicos de falha       │
+│  • Scalability - Projetar para crescimento                   │
 │  • Documentation - Documentar é essencial                    │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-### 📐 Architecture Standards
+### 📐 Padrões de Arquitetura
 
 - [**[Network Design Standards](https://claude.ai/chat/Network-Design-Standards)**](Network-Design-Standards)
 - [**[Security Architecture Patterns](https://claude.ai/chat/Security-Architecture-Patterns)**](Security-Architecture-Patterns)
@@ -332,7 +345,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 - [**[Naming Conventions](https://claude.ai/chat/Naming-Conventions)**](Naming-Conventions)
 - [**[Documentation Standards](https://claude.ai/chat/Documentation-Standards)**](Documentation-Standards)
 
-### ✅ Best Practices
+### ✅ Melhores Práticas
 
 | Área | Documento | Descrição |
 |------|-----------|-----------|
@@ -347,13 +360,13 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ## 📊 Arquiteturas de Referência
 
-### 🏗️ Reference Architectures
+### 🏗️ Modelos & Frameworks
 
 <table>
 <tr>
 <td width="50%">
 
-#### 🔐 Security Architectures
+#### 🔐 Arquiteturas de Segurança
 - [**[Zero Trust Network](https://claude.ai/chat/Arch-Zero-Trust-Network)**](Arch-Zero-Trust-Network)
 - [**[SASE Architecture](https://claude.ai/chat/Arch-SASE)**](Arch-SASE)
 - [**[Security Fabric](https://claude.ai/chat/Arch-Security-Fabric)**](Arch-Security-Fabric)
@@ -363,7 +376,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </td>
 <td width="50%">
 
-#### 🌐 Network Architectures
+#### 🌐 Arquiteturas de Rede
 - [**[SD-WAN Multi-Site](https://claude.ai/chat/Arch-SD-WAN-Multi-Site)**](Arch-SD-WAN-Multi-Site)
 - [**[Software-Defined Access](https://claude.ai/chat/Arch-SDA)**](Arch-SDA)
 - [**[Campus Network](https://claude.ai/chat/Arch-Campus-Network)**](Arch-Campus-Network)
@@ -374,7 +387,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </tr>
 </table>
 
-### 📐 Design Patterns
+### 📐 Padrões de Design
 
 - [**[High Availability Patterns](https://claude.ai/chat/Design-Pattern-HA)**](Design-Pattern-HA)
 - [**[Load Balancing Patterns](https://claude.ai/chat/Design-Pattern-Load-Balancing)**](Design-Pattern-Load-Balancing)
@@ -384,9 +397,9 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ---
 
-## 🤖 Scripts & Code Library
+## 🤖 Biblioteca de Scripts e Códigos
 
-### 📚 Script Repository
+### 📚 Repositório de Scripts
 
 | Categoria | Descrição | Link |
 |-----------|-----------|------|
@@ -396,7 +409,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 | **PowerShell** | Scripts Windows | [[PowerShell Scripts Library](https://claude.ai/chat/PowerShell-Scripts-Library)](PowerShell-Scripts-Library) |
 | **n8n Workflows** | Workflows de automação | [[n8n Workflows Library](https://claude.ai/chat/n8n-Workflows-Library)](n8n-Workflows-Library) |
 
-### 💻 Code Examples
+### 💻 Exemplos de Código
 
 - [**[REST API Examples](https://claude.ai/chat/API-Examples)**](API-Examples)
 - [**[Configuration Templates](https://claude.ai/chat/Configuration-Templates)**](Configuration-Templates)
@@ -408,15 +421,15 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ## 📈 Monitoramento & Observabilidade
 
-### 📊 Monitoring Stack
+### 📊 Stack de Observabilidade Moderna
 
 | Ferramenta | Propósito | Documentação |
 |------------|-----------|--------------|
 | **[[Prometheus](https://claude.ai/chat/Prometheus)](Prometheus)** | Metrics Collection | [[Setup](https://claude.ai/chat/Prometheus-Setup)](Prometheus-Setup) • [[Queries](https://claude.ai/chat/Prometheus-Queries)](Prometheus-Queries) • [[Alerts](https://claude.ai/chat/Prometheus-Alerts)](Prometheus-Alerts) |
 | **[[Grafana](https://claude.ai/chat/Grafana)](Grafana)** | Visualization | [[Dashboards](https://claude.ai/chat/Grafana-Dashboards)](Grafana-Dashboards) • [[Plugins](https://claude.ai/chat/Grafana-Plugins)](Grafana-Plugins) • [[Alerts](https://claude.ai/chat/Grafana-Alerts)](Grafana-Alerts) |
-| **[[Zabbix](https://claude.ai/chat/Zabbix)](Zabbix)** | Infrastructure Monitoring | [[Setup](https://claude.ai/chat/Zabbix-Setup)](Zabbix-Setup) • [[Templates](https://claude.ai/chat/Zabbix-Templates)](Zabbix-Templates) • [[Triggers](https://claude.ai/chat/Zabbix-Triggers)](Zabbix-Triggers) |
+| **[[Signoz](https://claude.ai/chat/Signoz)](Signoz)** | Full Stack Observability | [[Setup](https://claude.ai/chat/Signoz-Setup)](Signoz-Setup) • [[Templates](https://claude.ai/chat/Signoz-Templates)]Signoz-Templates) • [[Monitoring LLMs](https://claude.ai/chat/Monitoring LLMs)](Monitoring LLMs) |
 
-### 📈 Observability Practices
+### 📈 Práticas de Observabilidade
 
 - [**[Metrics & KPIs](https://claude.ai/chat/Metrics-and-KPIs)**](Metrics-and-KPIs)
 - [**[Log Aggregation](https://claude.ai/chat/Log-Aggregation)**](Log-Aggregation)
@@ -426,9 +439,9 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ---
 
-## 🔒 Compliance & Governance
+## 🔒 Conformidade e Governança
 
-### 📋 Compliance Frameworks
+### 📋 Estruturas de Conformidade (Frameworks)
 
 | Framework | Descrição | Recursos |
 |-----------|-----------|----------|
@@ -437,7 +450,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 | **[[ISO 27001](https://claude.ai/chat/ISO-27001)](ISO-27001)** | Information Security Management | [[Controls](https://claude.ai/chat/ISO-27001-Controls)](ISO-27001-Controls) • [[Audit](https://claude.ai/chat/ISO-27001-Audit)](ISO-27001-Audit) |
 | **[[SOC 2](https://claude.ai/chat/SOC2-Compliance)](SOC2-Compliance)** | Service Organization Controls | [[Checklist](https://claude.ai/chat/SOC2-Checklist)](SOC2-Checklist) • [[Evidence](https://claude.ai/chat/SOC2-Evidence)](SOC2-Evidence) |
 
-### 📊 Governance
+### 📊 Governança
 
 - [**[Security Policies](https://claude.ai/chat/Security-Policies)**](Security-Policies)
 - [**[Change Management](https://claude.ai/chat/Change-Management)**](Change-Management)
@@ -449,7 +462,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ## 🎯 Casos de Uso & Soluções
 
-### 💼 Enterprise Use Cases
+### 💼 Casos de Uso Empresarial
 
 | Caso de Uso | Indústria | Tecnologias | Link |
 |-------------|-----------|-------------|------|
@@ -473,7 +486,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 #### 📖 Documentação Oficial
 - [[Cisco Documentation](https://www.cisco.com/c/en/us/support/index.html)](https://www.cisco.com/c/en/us/support/index.html)
 - [[Fortinet Documentation](https://docs.fortinet.com/)](https://docs.fortinet.com/)
-- [[AWS Documentation](https://docs.aws.amazon.com/)](https://docs.aws.amazon.com/)
+- [[Docker Documentation](https://docs.docker.com/)](https://docs.docker.com/)
 - [[Kubernetes Documentation](https://kubernetes.io/docs/)](https://kubernetes.io/docs/)
 - [[Ansible Documentation](https://docs.ansible.com/)](https://docs.ansible.com/)
 
@@ -505,7 +518,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 
 ### ✍️ Contribuindo com a Wiki
 
-Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
+Todos os membros da GPS IT são encorajados a contribuir com a Wiki! Veja como:
 
 ```plaintext
 ┌──────────────────────────────────────────────────────────────┐
@@ -528,13 +541,13 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 - [**[Templates](https://claude.ai/chat/Documentation-Templates)**](Documentation-Templates) - Templates prontos para uso
 - [**[Review Process](https://claude.ai/chat/Documentation-Review-Process)**](Documentation-Review-Process) - Processo de revisão
 
-### 🏆 Top Contributors (Em breve, eu espero)
+### 🏆 Principais Colaboradores (Em breve, ainda acredito na boa vontade humana...)
 
-| Contribuidor | Páginas Criadas | Especialidade   |
-|--------------|-----------------|-----------------|
-| 🥇 **[Nome]** |   10        | Cisco ISE, Security|
-| 🥈 **[Nome]** |    5        |  FortiGate, SD-WAN |
-| 🥉 **[Nome]** |    2        | DevOps, Automation |
+| Contribuidor        | Páginas Criadas | Especialidade       |
+|---------------------|-----------------|---------------------|
+| 🥇 **Amândio Vaz**  |       10        | Cisco ISE, Security |
+| 🥈 **João Alves*    |        5        | FortiGate, SD-WAN   |
+| 🥉 **VAZIO**        |        2        | DevOps, Automation  |
 
 ---
 
@@ -547,7 +560,6 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 <td width="33%">
 
 #### 💬 Chat & Colaboração
-- **Slack**: #bu-engenharia
 - **Teams**: BU Engenharia
 - **Email**: engenharia@gpsit.com.br
 
@@ -555,8 +567,7 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 <td width="33%">
 
 #### 📚 Recursos Internos
-- [[Internal Portal](https://portal.gpsit.com.br/)](https://portal.gpsit.com.br)
-- [[GLPI Tickets](https://glpi.gpsit.com.br/)](https://glpi.gpsit.com.br)
+- [[NOC GPS IT - Sistema de Chamados(https://helpdesk.gpsit.com.br/)(https://helpdesk.gpsit.com.br)]
 
 </td>
 <td width="33%">
@@ -564,7 +575,6 @@ Todos os membros da equipe são encorajados a contribuir com a Wiki! Veja como:
 #### 🔧 Ferramentas
 - [[GitLab](https://gitlab.gpsit.com.br/)](https://gitlab.gpsit.com.br)
 - [[Grafana](https://grafana.gpsit.com.br/)](https://grafana.gpsit.com.br)
-- [[Zabbix](https://zabbix.gpsit.com.br/)](https://zabbix.gpsit.com.br)
 
 </td>
 </tr>
@@ -587,7 +597,7 @@ Responsáveis pela manutenção e curadoria da Wiki:
 │  📈 WIKI STATS                                               │
 ├──────────────────────────────────────────────────────────────┤
 │  📄 Total de Páginas: 2+                                     │
-│  👥 Contribuidores: 1                                        │
+│  👥 Contribuidores: 2                                        │
 │  📅 Última Atualização: Novembro 2025                        │
 │  🔥 Páginas Mais Visitadas:                                  │
 │     1. Cisco ISE Quick Start                                 │
@@ -628,26 +638,26 @@ gantt
     title Wiki Development Roadmap
     dateFormat YYYY-MM-DD
     section Content
-    Cisco Documentation Expansion    :2024-11-01, 60d
-    Fortinet Deep Dive              :2024-12-01, 45d
-    AIOps & ML Content              :2025-01-01, 60d
+    Cisco Documentation Expansion   :2025-11-01, 60d
+    Fortinet Deep Dive              :2025-12-01, 45d
+    AIOps & ML Content              :2026-01-01, 60d
     
     section Labs
-    Advanced Security Labs          :2024-11-15, 75d
-    Cloud Native Labs               :2024-12-15, 60d
-    AI/ML Integration Labs          :2025-01-15, 45d
+    Advanced Security Labs          :2025-11-15, 75d
+    Cloud Native Labs               :2025-12-15, 60d
+    AI/ML Integration Labs          :2026-01-15, 45d
     
     section Tools
-    Interactive Diagrams            :2024-11-01, 30d
-    Code Playground                 :2024-12-01, 45d
-    Search Enhancement              :2025-01-01, 30d
+    Interactive Diagrams            :2025-11-01, 30d
+    Code Playground                 :2025-12-01, 45d
+    Search Enhancement              :2026-01-01, 30d
 ```
 
 ---
 
 <div align="center">
 
-## 🌟 Wiki criada com ❤️ pela BU Engenharia GPS IT
+## 🌟 Wiki iniciada com ❤️ por Amândio Vaz, para todos os times da GPS IT
 
 **📚 Compartilhando Conhecimento • 🚀 Acelerando Aprendizado • 💡 Inovando Sempre**
 
