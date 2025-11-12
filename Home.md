@@ -54,7 +54,6 @@
 <h3>⚙️ Automação &amp; DevOps</h3>
 <ul>
 <li><a href="https://claude.ai/chat/Ansible-Playbooks"><strong>Ansible Playbooks</strong></a></li>
-<li><a href="https://claude.ai/chat/Terraform-Modules"><strong>Terraform Modules</strong></a></li>
 <li><a href="https://claude.ai/chat/Python-Automation"><strong>Python Automation</strong></a></li>
 <li><a href="https://claude.ai/chat/n8n-Workflows"><strong>n8n Workflows</strong></a></li>
 <li><a href="https://claude.ai/chat/CICD-Pipelines"><strong>CI/CD Pipelines</strong></a></li>
@@ -119,14 +118,14 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 <pre><code class="language-plaintext">┌──────────────────────────────────────────────────────────────┐
 │  📈 WIKI STATS                                               │
 ├──────────────────────────────────────────────────────────────┤
-│  📄 Total de Páginas: 2+                                   │
-│  👥 Contribuidores: 1+                                      │
+│  📄 Total de Páginas: 2+                                     │
+│  👥 Contribuidores: 1+                                       │
 │  📅 Última Atualização: Novembro 2025                        │
 │  🔥 Páginas Mais Visitadas:                                  │
 │     1. Cisco ISE Quick Start                                 │
-│     2. FortiGate Troubleshooting                            │
-│     3. Ansible Playbooks Library                            │
-│     4. Python Automation Scripts                            │
+│     2. FortiGate Troubleshooting                             │
+│     3. Ansible Playbooks Library                             │
+│     4. Python Automation Scripts                            │|
 │     5. Kubernetes Security                                   │
 └──────────────────────────────────────────────────────────────┘
 </code></pre>
@@ -142,7 +141,6 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </ul>
 <h3>📅 Próximas Adições</h3>
 <ul>
-<li>🔜 <strong>Lab 09</strong>: Multi-Cloud Terraform Deployment</li>
 <li>🔜 <strong>Guia</strong>: Advanced FortiAnalyzer Analytics</li>
 <li>🔜 <strong>Tutorial</strong>: LLM Integration for NOC Operations</li>
 <li>🔜 <strong>Reference</strong>: Complete API Documentation</li>
@@ -170,7 +168,7 @@ WSA | Web Security Appliance | Configuration • Policies • Integration
 </code></pre>
 <hr>
 <div align="center">
-<h2>🌟 Wiki iniciada com muito ❤️ por Amândio Vaz, para **TODOS** os times técnicos da GPS IT ©2025.</h2>
+<h2>🌟 Wiki iniciada com muito ❤️ por Amândio Vaz, para todos os times técnicos da GPS IT ©2025.</h2>
 <p><strong>📚 Compartilhando Conhecimento • 🚀 Acelerando Aprendizado • 💡 Inovando Sempre</strong></p>
 <hr>
 <p><img src="https://img.shields.io/badge/GPS_IT-Engineering-blue?style=for-the-badge" alt="GPS IT">
